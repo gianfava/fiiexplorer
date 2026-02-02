@@ -1,0 +1,5 @@
+{
+  "name": "FII Explorer BR",
+  "description": "Uma plataforma moderna para pesquisar e analisar Fundos Imobiliários brasileiros utilizando a API BRAPI e inteligência artificial Gemini para insights financeiros.",
+  "requestFramePermissions": []
+}
